@@ -1,0 +1,15 @@
+{
+  "mcpServers": {
+    "insforge": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@insforge/mcp@latest"
+      ],
+      "env": {
+        "API_KEY": "ik_d6e628bd651a72a98aafc0fec317e3ad",
+        "API_BASE_URL": "https://7j787p4a.eu-central.insforge.app"
+      }
+    }
+  }
+}
